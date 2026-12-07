@@ -7,8 +7,8 @@
 #
 # Install: brew install --cask revan/tap/conga
 cask "conga" do
-  version "0.1.0"
-  sha256 "d0c2a9cf839ad32270a2b1796936270dc15ca16761cf3c4719b57d6b47f1692b"
+  version "0.2.0"
+  sha256 "c9b5a0a5926dfb3986e3d3466c47a12b5202a1d4ac9e9c6e875abb7cf2257902"
 
   url "https://github.com/revan/conga/releases/download/v#{version}/Conga-v#{version}.zip"
   name "Conga"
